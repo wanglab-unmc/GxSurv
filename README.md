@@ -11,7 +11,7 @@ GxSurv is a Random Survival Forest framework that predicts line-specific overall
 | **G0Surv** | 9 baseline variables | all patients, from treatment initiation |
 | **G3Surv** | baseline + 3-month g-rate | alive at 3 months, from the 3-month landmark |
 | **G6Surv** | baseline + 6-month g-rate | alive at 6 months, from the 6-month landmark |
-| Ablations | clinical-only and g-rate-only refits; PSA-summary models (mean, nadir, max, ± g-rate) | per landmark |
+| Ablations | clinical-only and g-rate-only refits; PSA-summary models (mean, nadir, ± g-rate) | per landmark |
 | Unified | as above, trained across all treatment lines | pooled |
 | Comparators | CoxPH, DeepSurv, OSTransformer on the same patients and features | — |
 
